@@ -23,7 +23,7 @@ with open('data/weather.csv', 'r') as csvfile:
 
 # Write each year's data to a separate JSON file
 for year, data in yearly_data.items():
-    with open(f'data/{year}_weather_data.json', 'w') as jsonfile:
+    with open(f'data/{year}_weather.json', 'w') as jsonfile:
         json.dump(data, jsonfile)
 
 print("JSON files generated for each year.")

@@ -68,7 +68,7 @@ func determineDistributionType(columnData []float64) string {
 
 func main() {
 	var sampleSize int = 500
-	var fileName string = "data/weather_data_chunk_0.json"
+	var fileName string = "data/2023_weather.json"
 
 	// Load data from JSON file
 	data, err := loadData(fileName)

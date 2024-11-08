@@ -1,0 +1,7 @@
+
+Top 5 Correlations with Bookings per Day for 2015:
+avgtemp_f                         0.434430
+avgtemp_f_category_50-68F         0.415336
+avgtemp_f_category_32-50F         0.413672
+sun_duration                      0.247817
+condition_Patchy rain possible    0.047817

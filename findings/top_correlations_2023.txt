@@ -1,0 +1,7 @@
+
+Top 5 Correlations with Bookings per Day for 2023:
+sun_duration                 0.275401
+avgtemp_f                    0.227365
+avgtemp_f_category_32-50F    0.208514
+avgtemp_f_category_50-68F    0.196990
+condition_Sunny              0.074125

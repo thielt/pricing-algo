@@ -1,0 +1,7 @@
+
+Top 5 Correlations with Bookings per Day for 2019:
+avgtemp_f                    0.523134
+avgtemp_f_category_32-50F    0.447036
+avgtemp_f_category_50-68F    0.415177
+sun_duration                 0.341356
+avgtemp_f_category_68-85F    0.165459

@@ -1,0 +1,7 @@
+
+Top 5 Correlations with Bookings per Day for 2021:
+avgtemp_f                        0.730486
+avgtemp_f_category_50-68F        0.654114
+avgtemp_f_category_32-50F        0.608085
+sun_duration                     0.347367
+condition_Light freezing rain    0.143144

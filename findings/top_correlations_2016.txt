@@ -1,0 +1,7 @@
+
+Top 5 Correlations with Bookings per Day for 2016:
+sun_duration                               0.258170
+condition_Sunny                            0.107296
+condition_Partly cloudy                    0.074681
+condition_Moderate or heavy rain shower    0.067175
+condition_Moderate rain at times           0.066237

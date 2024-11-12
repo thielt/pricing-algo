@@ -1,5 +1,5 @@
 # Pricing Algorithm
-## Overview
+## Overview 
 The Pricing Algorithm is a tool that analyzes and predicts distributions of data, specifically for price-related data such as ticket prices, demand patterns, or any other variable that can be modeled with a probability distribution. This project automatically determines whether the data follows a discrete or continuous distribution and applies statistical models (such as Normal, Exponential, Gamma, Log-Normal, and Poisson) to generate predictions based on historical data.
 
 The system is designed to handle a mix of data types (numeric and string), process large datasets, and provide useful predictions that can be integrated into various applications, such as pricing models, demand forecasting, or decision-making systems.
